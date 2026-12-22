@@ -4,6 +4,8 @@
 
 Goiânia, Goiás, Brasil
 
+[Ver demonstração de QA](https://felipeccguimaraes003-png.github.io/serverest-documentacao-qa/) · [Relatório de testes](https://github.com/felipeccguimaraes003-png/serverest-documentacao-qa/blob/main/docs/relatorio-de-execucao.md) · [Currículo](https://felipeccguimaraes003-png.github.io/Felipe-Guimaraes-curriculo/)
+
 Trabalho com tecnologia e tenho experiência em sistemas empresariais, bancos de dados, implantação e qualidade de software.
 
 Boa parte do que aprendi sobre sistemas veio do suporte. Já precisei investigar por que uma nota fiscal era rejeitada, comparar arquivos XML, consultar registros em bancos de dados e reproduzir erros que aconteciam apenas em condições específicas.
